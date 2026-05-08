@@ -1,0 +1,27 @@
+<html>
+    <head>
+        <title>Non Pure Functions</title>
+    </head>
+    <body>
+        <h2>Non Pure Function Example</h2>
+
+        <button onclick="showResult()">
+        inc()</button>
+        <p id="output">
+        </p>
+        <script>
+            let c=0;
+            function inc(){
+                c++;
+                return c;
+            }
+            function showResult(){
+                const result1=inc();
+                const result2=inc();
+
+                document.getElementById("output").innerHTML=`First call : ${result1} <br>
+                second call: ${result2}`;
+            }
+        </script>
+    </body>
+</html>

@@ -1,0 +1,26 @@
+<html>
+    <head>
+        <title> pure function example</title>
+
+    </head>
+    <body>
+        <h2>
+            pure function example
+        </h2>
+        <button onclick="calculate()">calculate</button>
+<p id="output"></p>
+
+<script>
+    function calculateTotal(price,tax){
+        return price +tax;
+    }
+    function calculate(){
+        const result1= calculateTotal(100,10);
+        const result2 = calculateTotal(100,10);
+
+        document.getElementById("output").innerHTML= `First Call: ${result1}  <br>
+        Second Call : ${result2}`;
+    }
+</script>
+    </body>
+</html>

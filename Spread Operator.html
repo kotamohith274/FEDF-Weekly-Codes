@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <title>Spread Operator </title>
+    </head>
+
+    <body>
+
+        <h2>JS Spread Operator</h2>
+        <button onclick="showData()">Show Result</button>
+        <p id="output"></p>
+
+        <script>
+            function showData(){
+
+                const Insem1=[80,90,95,98];
+                const Insem2=[95,100,97,99];
+
+                const allMarks=[...Insem1,...Insem2];
+
+                const student={
+                    name:"Mohith",
+                    Reg no:2520030520
+
+                };
+
+                const updatedStudent={
+                    ...student,
+                    course:"React JS"
+                };
+
+                document.getElementById("output").innerHTML=All Marks:$(allMarks)<br><br>
+
+                Name:$(updatedStudent.name)<br>
+                Registration Number:()
+                
+
+            }
+        </script>
+    </body>
+</html>

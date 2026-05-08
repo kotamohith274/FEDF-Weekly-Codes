@@ -1,0 +1,26 @@
+<html>
+    <head>
+        <body>
+            <div id="App"></div>
+            <script>
+
+                function Header(){
+                    return "<h1 style='color:blue'>My Website</h1>"
+                }
+
+                function Navbar(){
+                    return "<p>< a href='#>Home</a>| <a href='#'>About</a>|<a href='#'>Contact</a></p>"
+                }
+                function content(){
+                    return "<p>Welcome to Component Based Design"
+                }
+                function Footer(){
+                    return "<h3 style =>'color:gray'>&copy;2026 My Website</h3>"
+                }
+                function App(){
+                    return Header()+Navbar()+content()+Footer();
+                }
+            </script>
+        </body>
+    </head>
+</html>

@@ -1,0 +1,29 @@
+<html>
+    <head>
+        <title>Undirectional Data Flow</title>
+    </head>
+    <body>
+        <h1>Counter Example</h1>
+        <h2 id="display">0</h2>
+
+        <button onclick="increment()">Increase</button>
+        <button onclick="decrement()">Decrease</button>
+
+        <script>
+            let count=0;
+
+            function render(){
+                document.getElementById("display")
+            }
+            function increment(){
+                count = count + 1;
+                render();
+            }
+            function decrement(){
+                count =count-1;
+                render();
+            }
+            render();
+        </script>
+    </body>
+</html>
